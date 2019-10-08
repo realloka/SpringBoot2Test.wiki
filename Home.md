@@ -15,7 +15,7 @@
 * influxDB
 
 남은 테스트 요소
-* flashMap
+- flashMap
 - ehcache, NoSQL(redis, mongo db), 웹서비스(Apache Cxf)
 - Spring Cloud 연동(설정 서버 등)
 - 기타 : 파일업로드, 엑셀처리(POI), 다국어, Validation
